@@ -1397,6 +1397,25 @@
         "eslint": "catalog:",
       },
     },
+    "packages/svg-renderer": {
+      "name": "@remotion/svg-renderer",
+      "version": "4.0.419",
+      "dependencies": {
+        "remotion": "workspace:*",
+      },
+      "devDependencies": {
+        "@remotion/eslint-config-internal": "workspace:*",
+        "@typescript/native-preview": "catalog:",
+        "eslint": "catalog:",
+        "react": "catalog:",
+        "react-dom": "catalog:",
+        "zod": "catalog:",
+      },
+      "peerDependencies": {
+        "react": ">=18.0.0",
+        "react-dom": ">=18.0.0",
+      },
+    },
     "packages/tailwind": {
       "name": "@remotion/tailwind",
       "version": "4.0.419",
@@ -3631,6 +3650,8 @@
     "@remotion/studio-shared": ["@remotion/studio-shared@workspace:packages/studio-shared"],
 
     "@remotion/svg-3d-engine": ["@remotion/svg-3d-engine@workspace:packages/svg-3d-engine"],
+
+    "@remotion/svg-renderer": ["@remotion/svg-renderer@workspace:packages/svg-renderer"],
 
     "@remotion/tailwind": ["@remotion/tailwind@workspace:packages/tailwind"],
 
